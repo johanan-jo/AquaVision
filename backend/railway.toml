@@ -1,0 +1,18 @@
+railway_project_name: "aquavision-backend"
+environments:
+  production:
+    variables:
+      FLASK_ENV: production
+      DATABASE_URL: ${{ DATABASE_URL }}
+    services:
+      - web:
+          build:
+            dockerfile: Dockerfile
+          variables:
+            PORT: ${{ PORT }}
+      - postgres:
+          template: postgres
+          variables:
+            POSTGRES_DB: groundwater_db
+            POSTGRES_USER: ${{ POSTGRES_USER }}
+            POSTGRES_PASSWORD: ${{ POSTGRES_PASSWORD }}

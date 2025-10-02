@@ -1,0 +1,37 @@
+{
+  "best_model": "linear_regression",
+  "feature_columns": [
+    "Water_Level_m",
+    "Temperature_C",
+    "Rainfall_mm",
+    "pH",
+    "Dissolved_Oxygen_mg_L",
+    "month",
+    "year",
+    "season",
+    "is_monsoon",
+    "is_summer",
+    "is_winter"
+  ],
+  "training_date": "2025-09-26T15:31:58.599587",
+  "model_performance": {
+    "random_forest": {
+      "mse": 9.681714269230691e-05,
+      "rmse": 0.009839570249371002,
+      "mae": 0.0059793627786303375,
+      "r2": 0.9998617117232709
+    },
+    "gradient_boosting": {
+      "mse": 5.589711582882781e-05,
+      "rmse": 0.007476437375436767,
+      "mae": 0.005533253489876895,
+      "r2": 0.9999201596369491
+    },
+    "linear_regression": {
+      "mse": 5.024935903120144e-31,
+      "rmse": 7.088678228781543e-16,
+      "mae": 5.231735896863752e-16,
+      "r2": 1.0
+    }
+  }
+}

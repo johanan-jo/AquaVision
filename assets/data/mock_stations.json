@@ -1,0 +1,70 @@
+{
+  "stations": [
+    {
+      "id": "DWLR001",
+      "name": "Delhi Central Station",
+      "location": "Connaught Place, New Delhi",
+      "latitude": 28.6315,
+      "longitude": 77.2167,
+      "currentWaterLevel": 15.2,
+      "state": "Delhi",
+      "district": "Central Delhi",
+      "lastUpdated": "2025-09-15T10:30:00Z"
+    },
+    {
+      "id": "DWLR002",
+      "name": "Mumbai Coastal Station",
+      "location": "Bandra West, Mumbai",
+      "latitude": 19.0596,
+      "longitude": 72.8295,
+      "currentWaterLevel": 8.7,
+      "state": "Maharashtra",
+      "district": "Mumbai",
+      "lastUpdated": "2025-09-15T10:25:00Z"
+    },
+    {
+      "id": "DWLR003",
+      "name": "Bangalore Tech Hub",
+      "location": "Electronic City, Bangalore",
+      "latitude": 12.8456,
+      "longitude": 77.6963,
+      "currentWaterLevel": 22.1,
+      "state": "Karnataka",
+      "district": "Bangalore Urban",
+      "lastUpdated": "2025-09-15T10:20:00Z"
+    },
+    {
+      "id": "DWLR004",
+      "name": "Chennai Industrial Zone",
+      "location": "Guindy, Chennai",
+      "latitude": 13.0101,
+      "longitude": 80.2209,
+      "currentWaterLevel": 6.3,
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "lastUpdated": "2025-09-15T10:15:00Z"
+    },
+    {
+      "id": "DWLR005",
+      "name": "Hyderabad IT Corridor",
+      "location": "HITEC City, Hyderabad",
+      "latitude": 17.4489,
+      "longitude": 78.3908,
+      "currentWaterLevel": 18.9,
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "lastUpdated": "2025-09-15T10:35:00Z"
+    },
+    {
+      "id": "DWLR006",
+      "name": "Pune Agricultural Zone",
+      "location": "Kharadi, Pune",
+      "latitude": 18.5679,
+      "longitude": 73.9143,
+      "currentWaterLevel": 12.4,
+      "state": "Maharashtra",
+      "district": "Pune",
+      "lastUpdated": "2025-09-15T10:28:00Z"
+    }
+  ]
+}

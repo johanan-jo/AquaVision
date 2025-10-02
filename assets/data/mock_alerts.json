@@ -1,0 +1,59 @@
+{
+  "alerts": [
+    {
+      "id": "A001",
+      "stationId": "DWLR004",
+      "stationName": "Chennai Industrial Zone",
+      "type": "depletion",
+      "title": "Critical Water Level Alert",
+      "message": "Water level has dropped below critical threshold. Immediate attention required.",
+      "timestamp": "2025-09-15T09:15:00Z",
+      "isRead": false,
+      "severity": "critical"
+    },
+    {
+      "id": "A002",
+      "stationId": "DWLR002",
+      "stationName": "Mumbai Coastal Station",
+      "type": "recharge",
+      "title": "Recharge Opportunity Detected",
+      "message": "Recent rainfall provides excellent groundwater recharge opportunity.",
+      "timestamp": "2025-09-15T08:45:00Z",
+      "isRead": false,
+      "severity": "medium"
+    },
+    {
+      "id": "A003",
+      "stationId": "DWLR001",
+      "stationName": "Delhi Central Station",
+      "type": "maintenance",
+      "title": "Scheduled Maintenance",
+      "message": "Station maintenance scheduled for tomorrow 10:00 AM - 2:00 PM.",
+      "timestamp": "2025-09-14T16:30:00Z",
+      "isRead": true,
+      "severity": "low"
+    },
+    {
+      "id": "A004",
+      "stationId": "DWLR003",
+      "stationName": "Bangalore Tech Hub",
+      "type": "recharge",
+      "title": "Optimal Recharge Conditions",
+      "message": "Current weather conditions favor groundwater recharge activities.",
+      "timestamp": "2025-09-14T14:20:00Z",
+      "isRead": false,
+      "severity": "medium"
+    },
+    {
+      "id": "A005",
+      "stationId": "DWLR006",
+      "stationName": "Pune Agricultural Zone",
+      "type": "emergency",
+      "title": "Equipment Malfunction",
+      "message": "Sensor calibration error detected. Technical team has been notified.",
+      "timestamp": "2025-09-14T11:10:00Z",
+      "isRead": true,
+      "severity": "high"
+    }
+  ]
+}

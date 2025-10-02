@@ -1,0 +1,60 @@
+{
+  "readings": [
+    {
+      "id": "R001",
+      "stationId": "DWLR001",
+      "waterLevel": 15.2,
+      "depth": 45.8,
+      "timestamp": "2025-09-15T10:30:00Z",
+      "quality": "Good"
+    },
+    {
+      "id": "R002",
+      "stationId": "DWLR001",
+      "waterLevel": 15.1,
+      "depth": 45.9,
+      "timestamp": "2025-09-14T10:30:00Z",
+      "quality": "Good"
+    },
+    {
+      "id": "R003",
+      "stationId": "DWLR001",
+      "waterLevel": 14.9,
+      "depth": 46.1,
+      "timestamp": "2025-09-13T10:30:00Z",
+      "quality": "Good"
+    },
+    {
+      "id": "R004",
+      "stationId": "DWLR001",
+      "waterLevel": 14.8,
+      "depth": 46.2,
+      "timestamp": "2025-09-12T10:30:00Z",
+      "quality": "Fair"
+    },
+    {
+      "id": "R005",
+      "stationId": "DWLR001",
+      "waterLevel": 14.6,
+      "depth": 46.4,
+      "timestamp": "2025-09-11T10:30:00Z",
+      "quality": "Fair"
+    },
+    {
+      "id": "R006",
+      "stationId": "DWLR001",
+      "waterLevel": 14.5,
+      "depth": 46.5,
+      "timestamp": "2025-09-10T10:30:00Z",
+      "quality": "Fair"
+    },
+    {
+      "id": "R007",
+      "stationId": "DWLR001",
+      "waterLevel": 14.3,
+      "depth": 46.7,
+      "timestamp": "2025-09-09T10:30:00Z",
+      "quality": "Poor"
+    }
+  ]
+}

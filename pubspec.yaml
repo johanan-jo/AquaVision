@@ -1,0 +1,54 @@
+name: aqua_vision
+description: Smart groundwater monitoring application for real-time DWLR data visualization
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Network & API
+  dio: ^5.3.4
+  http: ^1.1.0
+  connectivity_plus: ^5.0.2
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Maps & Location
+  flutter_map: ^6.2.1
+  latlong2: ^0.9.1
+  geolocator: ^10.1.0
+  
+  # UI & Charts
+  fl_chart: ^0.65.0
+  google_fonts: ^6.1.0
+  
+  # Utilities
+  intl: ^0.18.1
+  
+  # Language Support
+  translator: ^1.0.4+1
+  flutter_tts: ^3.8.3
+  speech_to_text: ^7.0.0
+  
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/

@@ -1,0 +1,16 @@
+id,name,district,state,latitude,longitude,climate_type,region
+1,Delhi Central,Central Delhi,Delhi,28.6139,77.209,semi-arid,north
+2,Mumbai Andheri,Mumbai Suburban,Maharashtra,19.1136,72.8697,tropical,west
+3,Bangalore Electronic City,Bangalore Urban,Karnataka,12.9716,77.5946,tropical_savanna,south
+4,Chennai Guindy,Chennai,Tamil Nadu,13.0827,80.2707,tropical_wet_dry,south
+5,Kolkata Salt Lake,North 24 Parganas,West Bengal,22.5726,88.3639,tropical_wet,east
+6,Hyderabad Gachibowli,Rangareddy,Telangana,17.385,78.4867,tropical_dry,south
+7,Pune Hinjewadi,Pune,Maharashtra,18.5204,73.8567,tropical_wet_dry,west
+8,Ahmedabad Satellite,Ahmedabad,Gujarat,23.0225,72.5714,arid,west
+9,Jaipur Malviya Nagar,Jaipur,Rajasthan,26.9124,75.7873,arid,north
+10,Lucknow Gomti Nagar,Lucknow,Uttar Pradesh,26.8467,80.9462,humid_subtropical,north
+11,Bhubaneswar Patia,Khordha,Odisha,20.2961,85.8245,tropical_wet,east
+12,Kochi Kakkanad,Ernakulam,Kerala,9.9312,76.2673,tropical_monsoon,south
+13,Chandigarh Sector 34,Chandigarh,Chandigarh,30.7333,76.7794,humid_subtropical,north
+14,Indore Vijay Nagar,Indore,Madhya Pradesh,22.7196,75.8577,tropical_dry,central
+15,Coimbatore Peelamedu,Coimbatore,Tamil Nadu,11.0168,76.9558,tropical_wet_dry,south
